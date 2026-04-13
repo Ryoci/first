@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的第一个网页</title>
+    <!-- 这里是 CSS，负责让网页变漂亮 -->
+    <style>
+        body {
+            font-family: "微软雅黑", sans-serif;
+            background-color: #f4f4f9;
+            text-align: center;
+            padding: 50px;
+            color: #333;
+        }
+        h1 {
+            color: #0078d7;
+            font-size: 40px;
+        }
+        p {
+            font-size: 18px;
+            color: #666;
+        }
+        .btn {
+            background-color: #0078d7;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #005bb5;
+        }
+        img {
+            width: 200px;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 这里是 HTML，负责网页的内容结构 -->
+    <h1>你好，世界！</h1>
+    <p>这是我亲手制作的第一个网页，感觉棒极了。</p >
+    
+    <button class="btn" onclick="sayHello()">点击我试试</button>
+    
+    <!-- 这是一张占位图片 -->
+    < img src="https://via.placeholder.com/200" alt="示例图片">
+
+    <!-- 这里是 JavaScript，负责网页的交互动作 -->
+    <script>
+        function sayHello() {
+            alert("恭喜你！你已经学会了网页交互！");
+        }
+    </script>
+
+</body>
+</html>
